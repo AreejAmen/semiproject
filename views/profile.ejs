@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile</title>
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body>
+  <h1>Profile</h1>
+  
+  <form id="changeNameForm">
+    <input type="text" name="firstName" placeholder="First Name" />
+    <input type="text" name="lastName" placeholder="Last Name" />
+    <button type="submit">Change Name</button>
+  </form>
+
+  <form id="changePasswordForm">
+    <input type="password" name="oldPassword" placeholder="Old Password" required />
+    <input type="password" name="newPassword" placeholder="New Password" required />
+    <input type="password" name="confirmPassword" placeholder="Confirm Password" required />
+    <button type="submit">Change Password</button>
+  </form>
+
+  <button id="enableOtpBtn">Enable OTP</button>
+
+  <script src="/js/profile.js"></script>
+</body>
+</html>

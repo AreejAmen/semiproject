@@ -1,0 +1,34 @@
+/* logout.css */
+body {
+  background: #fff0f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.logout-container {
+  text-align: center;
+  padding: 20px;
+  background: #ffe6f0;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logout-container h2 {
+  color: #db2777;
+  margin-bottom: 15px;
+}
+
+.logout-container button {
+  background: #f472b6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.logout-container button:hover {
+  background: #be185d;
+}
